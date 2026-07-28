@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empanadas Deliciosas</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+    <h2>🥟 Masa & Sabor</h2>
+</div>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+
+<a href="#menu">Menú</a>
+
+<a href="#nosotros">Nosotros</a>
+
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+<div class="carrito-icono">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="contador">0</span>
+
+</div>
+
+</header>
+
+<section id="inicio" class="hero">
+
+<div class="hero-texto">
+
+<h1>🥟 Sabor y Tradición en Cada Bocado</h1>
+
+<p>Horneadas con amor, disfrutadas con sabor.</p>
+
+<a href="#menu" class="boton">Ver Menú</a>
+
+</div>
+
+<div class="hero-imagen">
+
+<img src="imagenes/portada.jpg" alt="Empanadas">
+
+</div>
+
+</section>
+
+<section id="menu">
+
+<h2>Nuestro Menú</h2>
+
+<div class="productos">
+
+    <!-- Empanada de Carne -->
+
+    <div class="producto">
+
+        <img src="imagenes/empanadacarne.png"> 
+        <h3>🥟 Empanada de Carne</h3>
+
+        <p>
+            Elaborada con carne fresca y un delicioso sazón casero.
+        </p>
+
+        <h4>$0.75 <small>(Chica)</small></h4>
+        <h4>$1.25 <small>(Grande)</small></h4>
+
+        <button onclick="agregar('Empanada de Carne Chica',0.75)">
+            Agregar Chica
+        </button>
+
+        <button onclick="agregar('Empanada de Carne Grande',1.25)"
+        style="margin-top:10px;background:#d35400;">
+            Agregar Grande
+        </button>
+
+    </div>
+
+    <!-- Empanada de Pollo -->
+
+    <div class="producto">
+
+        <img src="imagenes/empanadapollo.jpg" alt="Empanada de Pollo">
+
+        <h3>🥟 Empanada de Pollo</h3>
+
+        <p>
+            Preparada con pollo fresco y una mezcla de ingredientes naturales que resaltan su delicioso sabor.
+        </p>
+
+        <h4>$0.75 <small>(Chica)</small></h4>
+        <h4>$1.25 <small>(Grande)</small></h4>
+
+        <button onclick="agregar('Empanada de Pollo Chica',0.75)">
+            Agregar Chica
+        </button>
+
+        <button onclick="agregar('Empanada de Pollo Grande',1.25)"
+        style="margin-top:10px;background:#d35400;">
+            Agregar Grande
+        </button>
+
+    </div>
+
+</div>
+</section>
+
+<section class="carrito">
+
+<h2>Tu Pedido</h2>
+
+<div id="lista"></div>
+
+<h3>Total:
+<span id="total">$0.00</span>
+</h3>
+
+<button onclick="enviarWhatsapp()" class="whatsapp">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+Enviar Pedido
+
+</button>
+
+</section>
+
+<section id="nosotros">
+
+<h2>Sobre Nosotros</h2>
+
+<p>
+
+En Masa & Sabor somos un emprendimiento panameño dedicado a la elaboración de empanadas de harina horneadas, preparadas de forma artesanal con ingredientes frescos, naturales y de la mejor calidad. Nos apasiona ofrecer un producto con auténtico sabor casero, cuidando cada detalle del proceso para garantizar frescura, higiene y una excelente experiencia para nuestros clientes. Trabajamos con dedicación para que cada empanada que llegue a tu mesa sea sinónimo de calidad, confianza y buen sabor.
+
+</p>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<a href="https://instagram.com/masaysabor.507" target="_blank">
+
+<i class="fa-brands fa-instagram"></i>
+
+Instagram
+
+</a>
+
+<br><br>
+
+<a href="https://wa.me/50763482169?text=Hola,%20quisiera%20hacer%20un%20pedido." target="_blank">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+WhatsApp
+
+</a>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 Empanadas Deliciosas
+
+</p>
+
+</footer>
+<button class="vaciar" onclick="vaciarCarrito()">
+🗑 Vaciar carrito
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
